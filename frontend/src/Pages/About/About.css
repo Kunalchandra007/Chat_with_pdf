@@ -1,0 +1,129 @@
+.faq-main-container {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 5% 4rem;
+  position: relative;
+}
+
+.faq-container {
+  max-width: 900px;
+  text-align: center;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.faq-container h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #e0e6ed 0%, #a78bfa 50%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.faq-container p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #b4bcd0;
+  font-weight: 400;
+}
+
+/* Accordion styling */
+.questions {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 5%;
+}
+
+.accordion-item {
+  background: rgba(15, 23, 41, 0.6) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  border-radius: 16px !important;
+  margin-bottom: 1.5rem !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+}
+
+.accordion-item:hover {
+  border-color: rgba(99, 102, 241, 0.6) !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+}
+
+.accordion-button {
+  background: rgba(26, 31, 58, 0.8) !important;
+  color: #e0e6ed !important;
+  font-weight: 600 !important;
+  font-size: 1.1rem !important;
+  padding: 1.5rem !important;
+  border: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%) !important;
+  color: #a78bfa !important;
+  box-shadow: none !important;
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+  border-color: transparent !important;
+}
+
+.accordion-button::after {
+  filter: brightness(0) saturate(100%) invert(79%) sepia(18%) saturate(1234%) hue-rotate(207deg) brightness(97%) contrast(96%);
+}
+
+.accordion-body {
+  background: rgba(10, 14, 39, 0.5) !important;
+  color: #b4bcd0 !important;
+  padding: 1.5rem !important;
+  font-size: 1rem !important;
+  line-height: 1.7 !important;
+  border-top: 1px solid rgba(99, 102, 241, 0.2) !important;
+}
+
+@media (max-width: 768px) {
+  .faq-main-container {
+    padding: 6rem 1rem 3rem;
+  }
+
+  .faq-container h1 {
+    font-size: 2rem;
+  }
+
+  .faq-container p {
+    font-size: 1rem;
+  }
+
+  .questions {
+    padding: 2rem 1rem;
+  }
+
+  .accordion-button {
+    font-size: 1rem !important;
+    padding: 1.2rem !important;
+  }
+
+  .accordion-body {
+    font-size: 0.95rem !important;
+    padding: 1.2rem !important;
+  }
+}

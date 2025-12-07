@@ -1,0 +1,170 @@
+.signupcontainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem 4rem;
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.signupcontainer h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #e0e6ed 0%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+  animation: slideDown 0.6s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.innercontainer {
+  background: rgba(15, 23, 41, 0.8);
+  backdrop-filter: blur(20px);
+  padding: 3rem;
+  border-radius: 24px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 450px;
+  animation: scaleIn 0.6s ease-out 0.2s both;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.innercontainer .mb-6 {
+  margin-bottom: 1.5rem !important;
+}
+
+.inputs {
+  background: rgba(26, 31, 58, 0.8) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  color: #e0e6ed !important;
+  border-radius: 12px !important;
+  padding: 1rem 1.5rem !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.inputs:focus {
+  background: rgba(26, 31, 58, 1) !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+}
+
+.inputs::placeholder {
+  color: #6b7280 !important;
+}
+
+.innercontainer label {
+  color: #9ca3af !important;
+  font-weight: 500 !important;
+}
+
+.btncontainer {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.login {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  color: white;
+  border: none;
+  padding: 0.9rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.login:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(99, 102, 241, 0.6);
+}
+
+.login:active {
+  transform: translateY(-1px);
+}
+
+.new {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.textpara {
+  color: #b4bcd0;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.newuser {
+  color: #a78bfa;
+  margin: 0;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.newuser:hover {
+  color: #c4b5fd;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .signupcontainer {
+    padding: 6rem 1rem 3rem;
+  }
+
+  .signupcontainer h2 {
+    font-size: 2rem;
+  }
+
+  .innercontainer {
+    padding: 2rem 1.5rem;
+  }
+
+  .login {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}

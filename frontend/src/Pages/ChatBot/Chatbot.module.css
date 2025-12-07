@@ -1,0 +1,222 @@
+.botcontainer {
+  min-height: 100vh;
+  padding: 8rem 5% 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.botcontainer h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #e0e6ed 0%, #a78bfa 50%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.6s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* File uploader styling */
+.botcontainer > label {
+  display: block;
+  margin: 2rem auto;
+  max-width: 600px;
+  padding: 3rem;
+  border: 2px dashed rgba(99, 102, 241, 0.5);
+  border-radius: 20px;
+  background: rgba(15, 23, 41, 0.6);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.botcontainer > label:hover {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.1);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+}
+
+.botcontainer > p {
+  text-align: center;
+  color: #a78bfa;
+  font-size: 1rem;
+  margin: 1rem 0 2rem;
+  font-weight: 500;
+}
+
+.inputbox {
+  display: flex;
+  gap: 1rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: rgba(15, 23, 41, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.inputbox > div {
+  flex: 1;
+}
+
+.inputs {
+  background: rgba(26, 31, 58, 0.8) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  color: #e0e6ed !important;
+  border-radius: 12px !important;
+  padding: 1rem 1.5rem !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.inputs:focus {
+  background: rgba(26, 31, 58, 1) !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+}
+
+.inputs::placeholder {
+  color: #6b7280 !important;
+}
+
+.inputbox label {
+  color: #9ca3af !important;
+  font-weight: 500 !important;
+}
+
+.inputbox button {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  border: none;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inputbox button:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6);
+}
+
+.inputbox button:active {
+  transform: translateY(-1px);
+}
+
+/* Conversation styling */
+.botcontainer > div:last-child {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.botcontainer > div:last-child > div {
+  background: rgba(15, 23, 41, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  animation: slideIn 0.4s ease-out;
+  transition: all 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.botcontainer > div:last-child > div:hover {
+  border-color: rgba(99, 102, 241, 0.5);
+  transform: translateX(5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+}
+
+.botcontainer > div:last-child p {
+  margin: 0.8rem 0;
+  line-height: 1.6;
+  color: #b4bcd0;
+}
+
+.botcontainer > div:last-child p b {
+  color: #a78bfa;
+  font-weight: 600;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.botcontainer > div:last-child p:first-child {
+  color: #e0e6ed;
+}
+
+.botcontainer > div:last-child p:last-child {
+  color: #c4b5fd;
+  background: rgba(99, 102, 241, 0.1);
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 3px solid #6366f1;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .botcontainer {
+    padding: 6rem 1rem 3rem;
+  }
+
+  .botcontainer h1 {
+    font-size: 2rem;
+  }
+
+  .inputbox {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .inputbox button {
+    width: 100%;
+  }
+}

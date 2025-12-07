@@ -1,0 +1,188 @@
+.registercontainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem 4rem;
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.head {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #e0e6ed 0%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+  animation: slideDown 0.6s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.registerinnercontainer {
+  background: rgba(15, 23, 41, 0.8);
+  backdrop-filter: blur(20px);
+  padding: 3rem;
+  border-radius: 24px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 600px;
+  animation: scaleIn 0.6s ease-out 0.2s both;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.topcontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.custom-width {
+  width: 100%;
+}
+
+.register,
+.registerinnercontainer input,
+.registerinnercontainer select {
+  background: rgba(26, 31, 58, 0.8) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  color: #e0e6ed !important;
+  border-radius: 12px !important;
+  padding: 1rem 1.5rem !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+  margin-bottom: 1rem;
+}
+
+.register:focus,
+.registerinnercontainer input:focus,
+.registerinnercontainer select:focus {
+  background: rgba(26, 31, 58, 1) !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+}
+
+.registerinnercontainer label {
+  color: #9ca3af !important;
+  font-weight: 500 !important;
+}
+
+.registerinnercontainer select option {
+  background: #1a1f3a;
+  color: #e0e6ed;
+}
+
+.registerbtn {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.registerbtnsection {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.9rem 3rem !important;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+  border-radius: 12px !important;
+  cursor: pointer !important;
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4) !important;
+  transition: all 0.3s ease !important;
+  width: 100%;
+}
+
+.registerbtnsection:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%) !important;
+  transform: translateY(-3px) !important;
+  box-shadow: 0 12px 35px rgba(99, 102, 241, 0.6) !important;
+}
+
+.registerbtnsection:active {
+  transform: translateY(-1px) !important;
+}
+
+.existingacc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.textpara {
+  color: #b4bcd0;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.newuser {
+  color: #a78bfa;
+  margin: 0;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.newuser:hover {
+  color: #c4b5fd;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .registercontainer {
+    padding: 6rem 1rem 3rem;
+  }
+
+  .head {
+    font-size: 2rem;
+  }
+
+  .registerinnercontainer {
+    padding: 2rem 1.5rem;
+  }
+
+  .topcontainer {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .registerbtnsection {
+    padding: 0.8rem 2rem !important;
+    font-size: 1rem !important;
+  }
+}
